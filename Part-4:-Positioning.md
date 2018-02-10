@@ -5,7 +5,7 @@
 * position values, z-index
 * tranform: rotation
 
-# Exercise 3b: Scandinavian Flag
+# Exercise: Scandinavian Flag (2nd one)
 
 Start a new html file and make a Scandinavian flag using divs, classes and absolute positioning
 
