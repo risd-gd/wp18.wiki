@@ -17,7 +17,4 @@ Designing websites starts with structural thinking -- blocking in shapes in the 
 ###Links
 * [More about Paul Elliman's "Bits"](http://www.itsnicethat.com/articles/moma-ecstatic-alphabets-slash-heaps-of-language)
 * [Pocket Pictograms](http://edharrisondesign.com/pocketpictograms/)
-* [Previous solutions](http://fc12.johncaserta.info/triennial)
-
-<img src="http://fc12.johncaserta.info/wp-content/uploads/2012/10/Screen-Shot-2013-01-03-at-4.05.46-PM-570x566.png" alt="Screen Shot 2013-01-03 at 4.05.46 PM" width="570" height="566" class="alignnone size-medium wp-image-5961" />
 
