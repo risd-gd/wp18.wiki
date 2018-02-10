@@ -4,7 +4,7 @@ Designer Paul Elliman has been collecting small found objects that resemble typo
 
 This assignment asks you to collect objects of your own, whether in your home, around town, at RISD 2nd life, etc., and draw them using HTML and CSS. <strong>Do not choose iPhones or super-common electronics</strong>. Hunt around for unique and simple forms -- like a band aid. 
 
-With CSS3, it is possible to draw non-rectangular shapes right in the browser. You may use any foreground and any background color, but be sure to use only one color for each -- thereby working with form and counterform only. You may stylize (simplify) your original object as needed, but the goal is to make a faithful copy of the object. Consider the perspective that you choose for the object. You are encouraged to plan out your drawings in your F&C course notebook first.
+With CSS, it is possible to draw non-rectangular shapes right in the browser. You may use any foreground and any background color, but be sure to use only one color for each -- thereby working with form and counterform only. You may stylize (simplify) your original object as needed, but the goal is to make a faithful copy of the object. Consider the perspective that you choose for the object. You are encouraged to sketch out your drawings first with where your elements will go.
 
 Make five drawings using div tags and css classes. Create an html file for each digital bit (use the name of the object as file name), and put them into a folder called "Digital Bits" in your github repo. 
 
