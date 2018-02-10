@@ -6,7 +6,7 @@
 * min/max
 * gap
 
-# Exercise A: Make a flag at a certain size using CSS grid
+# Exercise A: Make a flag using CSS grid
 
 [Choose a country](https://www.crwflags.com/fotw/flags/country.html) with a solid shaped flag and make it using css grid.
 
