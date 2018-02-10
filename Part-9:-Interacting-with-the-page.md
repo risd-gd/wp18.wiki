@@ -3,3 +3,7 @@
 * jquery
 * transition
 * animation
+
+# Exercise
+
+Change one flag into another
