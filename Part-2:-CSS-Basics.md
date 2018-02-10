@@ -1,10 +1,10 @@
 # What we'll cover
 
-* calling css: external vs internal vs inline
-* units (px, em, rem, %, vh, )
-* box model (border-size): width, padding, margin
-* using four sides (top, right, bottom, left)
-* color (rgba)
+* Calling CSS: external vs internal vs inline
+* Units (px, em, rem, %, vh, )
+* Box model: width, padding, margin, [box-sizing](https://www.w3schools.com/cssref/css3_pr_box-sizing.asp)
+* Using four sides (top, right, bottom, left)
+* Color (rgba)
 
 # Exercise: Add CSS to HTML
 
