@@ -2,7 +2,7 @@
 
 * Defining grid
 * columns/rows
-* units (fr, %, px)
+* units (fr, px)
 * min/max
 * gap
 
