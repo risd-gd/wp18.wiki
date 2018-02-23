@@ -4,6 +4,7 @@
 * columns/rows
 * units (fr, px)
 * min/max
+* align-content/self, justify-content/self
 * gap
 
 # Exercise A: Make three flags using CSS grid
@@ -20,3 +21,4 @@ Commit and sync your work. See what others have done. Copy someone else's file a
 * [Grid by Example](https://gridbyexample.com/learn/)
 * [CSS Grid Garden](http://cssgridgarden.com/)
 * [Mozilla Grid Overview](https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_Grid_Layout)
+* [Arena links on grid, etc](https://www.are.na/john-caserta/web-teaching)
