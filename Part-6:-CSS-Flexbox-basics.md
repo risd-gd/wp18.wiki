@@ -11,3 +11,5 @@ Code up the following flags in separate html files using flexbox and external sv
 * [Senegal](https://www.crwflags.com/fotw/flags/sn.html)
 * [Choose your own](https://www.crwflags.com/fotw/flags/country.html)
 
+# Resources
+* [Flexbox overview](https://css-tricks.com/snippets/css/a-guide-to-flexbox/)
