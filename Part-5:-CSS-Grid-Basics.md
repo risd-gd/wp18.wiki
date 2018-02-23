@@ -10,10 +10,13 @@
 
 # Exercise: Make three flags using CSS grid
 
-* [United States](https://www.crwflags.com/fotw/flags/us.html)
 * [Nairu](https://www.crwflags.com/fotw/flags/nr.html)
+* [United States](https://www.crwflags.com/fotw/flags/us.html)
 * [Choose a country](https://www.crwflags.com/fotw/flags/country.html) with a solid shaped flag and make it using css grid.
 
+# Exercise B: Adapt someone else's
+
+Commit and sync your work. See what others have done above. Copy someone else's file and use the grid differently to make your own flag. Do not change the grid css, only the html and how it uses the grid.
 
 # Resources
 * [Grid by Example](https://gridbyexample.com/learn/)
