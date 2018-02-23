@@ -8,7 +8,7 @@
 * gap
 * explicit vs implicit
 
-# Exercise A: Make three flags using CSS grid
+# Exercise: Make three flags using CSS grid
 
 * [United States](https://www.crwflags.com/fotw/flags/us.html)
 * [Nairu](https://www.crwflags.com/fotw/flags/nr.html)
