@@ -8,7 +8,6 @@
 
 # Exercise A: Make three flags using CSS grid
 
-* [Greece](https://www.crwflags.com/fotw/flags/gr.html)
 * [United States](https://www.crwflags.com/fotw/flags/us.html)
 * [Nairu](https://www.crwflags.com/fotw/flags/nr.html)
 * [Choose a country](https://www.crwflags.com/fotw/flags/country.html) with a solid shaped flag and make it using css grid.
