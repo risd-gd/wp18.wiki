@@ -6,6 +6,7 @@
 * min/max
 * align-content/self, justify-content/self
 * gap
+* explicit vs implicit
 
 # Exercise A: Make three flags using CSS grid
 
