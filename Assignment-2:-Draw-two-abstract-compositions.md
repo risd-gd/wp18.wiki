@@ -6,7 +6,7 @@ Make use of the following css properties to achieve a dynamic composition
 * z-index (can be applied to grid children
 * rgba colorspace
 * mix-blend modes
-* grid-template-columns: repeat(auto-fit, minmax(100px, 1fr)); [see my example]("/examples/grid.html")
+* grid-template-columns: repeat(auto-fit, minmax(100px, 1fr)); [see my example](/examples/grid.html)
 
 Produce two distinct compositions. You should use flexbox and css grid... each composition may use both, or each may use one.
 
