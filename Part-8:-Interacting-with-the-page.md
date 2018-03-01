@@ -6,4 +6,4 @@
 
 # Exercise
 
-Add animation and click events to your previous flag exercise. Make sure to duplicate (or save as).
+Code up the flag of [Burkina Faso](https://www.crwflags.com/fotw/flags/bf.html). On click, change it to the flag of [Vietnam](https://www.crwflags.com/fotw/flags/vn.html); note scale difference of star.
