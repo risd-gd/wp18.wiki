@@ -14,7 +14,7 @@ Websites today are often designed with these subtle shifts in elements. We’ll 
 
 # Exercise
 
-Code up the flag of [Burkina Faso](https://www.crwflags.com/fotw/flags/bf.html). On click, change it to the flag of [Vietnam](https://www.crwflags.com/fotw/flags/vn.html); note scale difference of star.
+Code up the flag of [Burkina Faso](https://www.crwflags.com/fotw/flags/bf.html). On click, change it to the flag of [Senegal](https://www.crwflags.com/fotw/flags/sn.html); note scale difference of star.
 
 
 
