@@ -3,7 +3,7 @@ SVG (Standard Vector Graphics) are a great opportunity for designers to embed cr
 * Embedding SVG
 * Example [SVG](https://risd-gd.github.io/wp18/examples/svg.html) file
 * [NounProject](http://nounproject.com) and Modern Pictograms
-* [Lottie](https://airbnb.design/lottie/) and [Lottiefiles](https://www.lottiefiles.com/)
+* [Lottie](https://airbnb.design/lottie/) and [Lottiefiles](https://www.lottiefiles.com/) and [MP for Lottie](https://airbnb.design/modern-pictograms-for-lottie/)
 * Example [Lottie](https://risd-gd.github.io/wp18/examples/lottie.html) file
 
 ### Exercise
