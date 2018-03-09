@@ -1,10 +1,10 @@
 SVG (Standard Vector Graphics) are a great opportunity for designers to embed crisp/scaleable graphics onto a webpage. If embedded as code, the SVGs can be altered in CSS or jQuery by the developer or the user. We'll take a look at the basic structure of an SVG element and work with the candy cane svg provided.
 
 * Embedding SVG
-* Example [SVG](/wp18/examples/svg.html) file
+* Example [SVG](https://risd-gd.github.io/wp18/examples/svg.html) file
 * [NounProject](http://nounproject.com) and Modern Pictograms
 * [Lottie](https://airbnb.design/lottie/) and [Lottiefiles](https://www.lottiefiles.com/)
-* Example [Lottie](/wp18/examples/lottie.html) file
+* Example [Lottie](https://risd-gd.github.io/wp18/examples/lottie.html) file
 
 ### Exercise
 
