@@ -12,7 +12,7 @@ Make five drawings using div tags and css classes. Create an html file for each 
 Designing websites starts with structural thinking -- blocking in shapes in the browser. It's the exact same thinking required needed to establish blocks needed to form these drawings. This process demands that you both plan your shapes in advance (by sketching) and adapt them to the reality of what you are able to code and what you see while you are coding.You will also become intimately familiar with units, css classes, positioning and floating as well.
 
 ### Example code for reference
-<a href="http://risd-gd.github.io/wp18/examples/week_one/css-shapes.html">You may make use of these CSS-drawn shapes</a>
+<a href="http://risd-gd.github.io/wp18/examples/css-shapes.html">You may make use of these CSS-drawn shapes</a>
 
 ###Links
 * [More about Paul Elliman's "Bits"](http://www.itsnicethat.com/articles/moma-ecstatic-alphabets-slash-heaps-of-language)
