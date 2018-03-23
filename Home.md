@@ -4,7 +4,7 @@ Editable page... good place to put a list, some to-dos, etc.
 
 **Session two sites:**
 
-* Anne Hilary Dupont - https://github.com/hilarydupont/h_dupont_webdesign
+* Anne Hilary Dupont - https://github.com/hilarydupont/hdp_wp18
 * Ellen Christensen - https://github.com/maybonne/ec_programming_wkshp
 * Clarisse Angkasa - https://github.com/clarangkasa/clarwp
 * Gabriel Abascal - https://github.com/gab2909/gabrielabascal-wp18
