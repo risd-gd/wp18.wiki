@@ -10,7 +10,7 @@ Editable page... good place to put a list, some to-dos, etc.
 * Gabriel Abascal - https://github.com/gab2909/gabrielabascal-wp18
 * Amily He - https://github.com/amilyhe2018/ah
 * Brianna Tse - https://github.com/briannatse/btse-wp18
-* Daniel Stone - https://github.com/dvstone/daniel-stone.git
+* Daniel Stone - https://github.com/dvstone/daniel-stone
 * Adrienne Hugh - https://github.com/addyhugh/ahugh-wp18
 * Grace Kim - https://github.com/graceminjikim/wp18
 * Angela Torchio - https://github.com/angelatorchio/atorchiowp18
