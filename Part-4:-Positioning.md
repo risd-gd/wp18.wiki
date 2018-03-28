@@ -4,6 +4,7 @@
 * aboslute absolutes
 * position values, z-index
 * tranform: rotation
+* overflow (hidden)
 
 # Exercise: Scandinavian Flag (2nd one)
 
