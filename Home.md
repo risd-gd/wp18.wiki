@@ -12,7 +12,7 @@ Editable page... good place to put a list, some to-dos, etc.
 * Brianna Tse - https://github.com/briannatse/btse-wp18
 * Daniel Stone - https://github.com/dvstone/daniel-stone
 * Adrienne Hugh - https://github.com/addyhugh/ahugh-wp18
-* Grace Kim - https://github.com/graceminjikim/wp18
+* Grace Kim - https://github.com/graceminjikim/grace-kim_wp
 * Angela Torchio - https://github.com/angelatorchio/atorchiowp18
 * Taehwan Lee - https://github.com/taelee7/T_L_Digital_Bits
 * June Yoon – https://github.com/jyoon10/wp18_juneyoon
