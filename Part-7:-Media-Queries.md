@@ -3,7 +3,7 @@ Media queries allow different declaration blocks to be called in different condi
 # What we'll cover
 
 * Syntax for media query
-![flag](https://github.com/risd-gd/wp18/wiki/Part-8:-Interacting-with-the-page)
+
 # Exercise: Change one flag to another
 
 Using flex or grid, create a simple flag (your own country?). Change that flag to two other designs at two breakpoints (720px width and 360px width).
