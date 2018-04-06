@@ -27,13 +27,12 @@ Code up the flag of [Burkina Faso](https://www.crwflags.com/fotw/flags/bf.html).
 * [Inspiring Commodore art](http://prostheticknowledge.tumblr.com/post/171603987826/81-year-old-commodore-amiga-artist-samia-halaby)
 
 ### Interactions examples
-<ul>
-<li><a href='http://fc12.johncaserta.info/wp-content/uploads/2012/09/x-pseudo.html'>Pseudo classes</a></li>
-<li><a href='http://fc12.johncaserta.info/wp-content/uploads/2012/09/hover.html'>Hover</a></li>
-<li><a href='http://fc12.johncaserta.info/wp-content/uploads/2012/09/translate.html'>Translate</a></li>
-<li><a href='http://fc12.johncaserta.info/wp-content/uploads/2012/09/rotate2.html'>Click and hide</a></li>
-<li><a href='https://robots.thoughtbot.com/css-animation-for-beginners'>Animations overview</a></li>
-</ul>
+
+* <a href='http://fc12.johncaserta.info/wp-content/uploads/2012/09/x-pseudo.html'>Pseudo classes</a>
+* <a href='http://fc12.johncaserta.info/wp-content/uploads/2012/09/hover.html'>Hover</a>
+* <a href='http://fc12.johncaserta.info/wp-content/uploads/2012/09/translate.html'>Translate</a>
+* <a href='http://fc12.johncaserta.info/wp-content/uploads/2012/09/rotate2.html'>Click and hide</a>
+* <a href='https://robots.thoughtbot.com/css-animation-for-beginners'>Animations overview</a>
 * [Coordination](http://fc12.johncaserta.info/wp-content/uploads/2012/09/coordination.html)
 
 
