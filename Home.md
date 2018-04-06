@@ -15,3 +15,4 @@ Editable page... good place to put a list, some to-dos, etc.
 * Grace Kim - https://github.com/graceminjikim/wp18
 * Angela Torchio - https://github.com/angelatorchio/atorchiowp18
 * Taehwan Lee - https://github.com/taelee7/T_L_Digital_Bits
+* June Yoon – https://github.com/jyoon10/wp18_juneyoon
