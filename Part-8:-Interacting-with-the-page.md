@@ -35,5 +35,3 @@ Code up the flag of [Burkina Faso](https://www.crwflags.com/fotw/flags/bf.html).
 * <a href='https://robots.thoughtbot.com/css-animation-for-beginners'>Animations overview</a>
 * [Coordination](http://fc12.johncaserta.info/wp-content/uploads/2012/09/coordination.html)
 
-
-### CSS Properties introduced
