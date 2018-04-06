@@ -24,6 +24,7 @@ Code up the flag of [Burkina Faso](https://www.crwflags.com/fotw/flags/bf.html).
 * ["The Role of Decorative Animations in Web Design"](http://www.printmag.com/web-design/the-role-of-decorative-animations-in-web-design/)
 * [Animate.css](https://daneden.github.io/animate.css/)
 * http://multifesto.2x4.org/
+* [Inspiring Commodore art](http://prostheticknowledge.tumblr.com/post/171603987826/81-year-old-commodore-amiga-artist-samia-halaby)
 
 ### Interactions examples
 <ul>
