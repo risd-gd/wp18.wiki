@@ -14,5 +14,4 @@ Using flex or grid, create a simple flag (your own country?). Change that flag t
 * [w3 schools on media queries](https://www.w3schools.com/css/css_rwd_mediaqueries.asp)
 * [MDN on queries](https://developer.mozilla.org/en-US/docs/Web/CSS/Media_Queries/Using_media_queries)
 * [Ethan Marcotte on Responsive Design](https://alistapart.com/article/responsive-web-design)
-* [Arena links on grid, etc](https://www.are.na/john-caserta/web-teaching)
 
