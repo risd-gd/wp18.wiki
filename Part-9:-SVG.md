@@ -8,5 +8,5 @@ SVG (Standard Vector Graphics) are a great opportunity for designers to embed cr
 
 ### Exercise
 
-Copy the candy cane svg from the example file and paste into a new file. Color the candy cane the same as the candy cane you were given. 
+Copy the candy cane svg from the [example file](https://github.com/risd-gd/wp18/tree/master/examples) or from the [img](https://github.com/risd-gd/wp18/tree/master/img) folder and paste into a new file. Color the candy cane the same as the candy cane you were given. 
 
