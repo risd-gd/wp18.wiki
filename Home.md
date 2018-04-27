@@ -5,14 +5,14 @@ Editable page... good place to put a list, some to-dos, etc.
 [Add repo URL](https://docs.google.com/document/d/1Hxic7Eh_AtJZhi71KCdSmKUhCI42IhL_TR7uE_bocRE/edit?usp=sharing)
 
 **Session three sites:**
-* Jeremy Bass - https://jrbass.github.io/Seabass2_wp18/    					
+* Jeremy Bass - https://github.com/jrbass/Seabass2_wp18/    					
 * Noel Ferraris - https://github.com/NoelFerraris 
 * Jiahui Luo - https://github.com/Wovokaaa/Web
 * Yu Dong-https://github.com/yukitadong/YU-DONG
-* Mukul Chakravarthi - https://mukulchakravarthi.github.io/mukul-wp18/
+* Mukul Chakravarthi - https://github.com/mukulchakravarthi/mukul-wp18/
 * Elaine Lopez - https://github.com/elailo12/wp-spring2018
 * Christine Kim - https://github.com/xchiki/wp18-ckim
-* Kun Yin https://melodykunyin.github.io/web-programming/
+* Kun Yin https://github.com/melodykunyin/web-programming/
 * Yiqun Zhou-https://github.com/bigbrigandhewada
 
 
