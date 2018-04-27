@@ -5,7 +5,6 @@ Editable page... good place to put a list, some to-dos, etc.
 [Add repo URL](https://docs.google.com/document/d/1Hxic7Eh_AtJZhi71KCdSmKUhCI42IhL_TR7uE_bocRE/edit?usp=sharing)
 
 **Session three sites:**
-* Clarisse Angkasa - https://github.com/clarangkasa/clarwp
 * Jeremy Bass - https://jrbass.github.io/Seabass2_wp18/    					
 * Noel Ferraris - https://github.com/NoelFerraris 
 * Jiahui Luo - https://github.com/Wovokaaa/Web
