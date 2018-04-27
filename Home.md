@@ -18,3 +18,13 @@ Editable page... good place to put a list, some to-dos, etc.
 * Taehwan Lee - https://github.com/taelee7/T_L_Digital_Bits
 * June Yoon – https://github.com/jyoon10/wp18_juneyoon
 * Ji Eun Jeong - https://github.com/jippi05/Ji-Eun-Jeong
+
+**Session three sites:**
+
+* Jeremy Bass - https://github.com/jrbass/Seabass_wp18
+* Noel Ferraris-https://github.com/NoelFerraris 
+* Jiahui Luo - https://github.com/Wovokaaa/Web
+* Yu Dong-https://github.com/yukitadong/YU-DONG
+* Mukul Chakravarthi - https://mukulchakravarthi.github.io/mukul-wp18/
+* Elaine Lopez - https://github.com/elailo12/wp-spring2018
+* Christine Kim - https://github.com/xchiki/wp18-ckim
