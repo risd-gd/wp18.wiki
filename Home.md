@@ -2,6 +2,7 @@ Editable page... good place to put a list, some to-dos, etc.
 
 [arena](https://www.are.na/john-caserta/web-programming-1520213237) is where I (John) have put links to resources. The [wp16](https://github.com/risd-gd/wp16/wiki) from 2 years ago is also pretty good. Perhaps Miro or others will add a link to their collections or add to John's open channels. 
 
+[Add repo URL](https://docs.google.com/document/d/1Hxic7Eh_AtJZhi71KCdSmKUhCI42IhL_TR7uE_bocRE/edit?usp=sharing)
 **Session two sites:**
 
 * Anne Hilary Dupont - https://github.com/hilarydupont/hdp_wp18
