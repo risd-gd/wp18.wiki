@@ -28,3 +28,5 @@ Editable page... good place to put a list, some to-dos, etc.
 * Mukul Chakravarthi - https://mukulchakravarthi.github.io/mukul-wp18/
 * Elaine Lopez - https://github.com/elailo12/wp-spring2018
 * Christine Kim - https://github.com/xchiki/wp18-ckim
+* Kun Yin https://melodykunyin.github.io/web-programming/
+* Yiqun Zhou-https://github.com/bigbrigandhewada
