@@ -5,7 +5,7 @@ Editable page... good place to put a list, some to-dos, etc.
 
 **Session three sites:**
 * Jeremy Bass - https://github.com/jrbass/Seabass2_wp18/    					
-* Noel Ferraris - https://github.com/NoelFerraris 
+* Noel Ferraris - https://github.com/NoelFerraris/Noel-Spring18 
 * Jiahui Luo - https://github.com/Wovokaaa/Web
 * Yu Dong-https://github.com/yukitadong/YU-DONG
 * Mukul Chakravarthi - https://github.com/mukulchakravarthi/mukul-wp18/
